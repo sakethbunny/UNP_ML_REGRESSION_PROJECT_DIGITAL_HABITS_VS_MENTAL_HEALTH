@@ -158,4 +158,6 @@ This project was collaboratively developed by a team of 4 members as an explorat
 
 The project involved data preprocessing, exploratory analysis, model development, experimentation, performance evaluation, and comparison of multiple algorithms.
 
-https://drive.google.com/drive/folders/1OTRSf6ebDcXprvqTGS0CsO8BXoeh8YHA?usp=sharing
+drive link for code: https://drive.google.com/file/d/1rZsd6QZkFMvesY8DHRJmY4wlcEeA_lTs/view?usp=sharing
+
+drive link for ppt: https://docs.google.com/presentation/d/1dgXed1YV5Ri5M4XEUepLsKc8ye45_4St/edit?usp=sharing&ouid=110416670040976665359&rtpof=true&sd=true
